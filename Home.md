@@ -1,0 +1,3 @@
+Welcome to the SwaggerUI.Themes wiki!
+
+Coming soon for a better documentation...
