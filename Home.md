@@ -1,6 +1,6 @@
 
 <p>
-  <img align="left" width="40" height="40" src="https://github.com/teociaps/SwaggerUI.Themes/blob/main/build/icon.png" alt="ico">
+  <img align="left" width="64" height="64" src="https://github.com/teociaps/SwaggerUI.Themes/blob/main/build/icon.png" alt="ico">
 </p>
 
 # &nbsp;Welcome to Swagger UI Enhancer for ASP.NET Core!
