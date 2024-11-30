@@ -17,7 +17,7 @@
 - [Advanced Options](Advanced-Options)
   - [Both Classic and Modern Themes](Advanced-Options#available-for-both-classic-and-modern-themes)
     - [Sticky Operations](Advanced-Options#1-sticky-operations)
-  - [Modern Themes Only](Advanced-Options#modern-themes-only-features)
+  - [Modern Themes Only](Advanced-Options#modern-themes-only)
     - [Pinnable Topbar](Advanced-Options#2-pinnable-topbar)
     - [Back to Top Button](Advanced-Options#3-back-to-top-button)
     - [Expand/Collapse All Operations](Advanced-Options#4-expandcollapse-all-operations)

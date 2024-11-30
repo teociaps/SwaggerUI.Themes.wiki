@@ -13,7 +13,7 @@ This section highlights key breaking changes introduced in major version updates
 
   - `ModernStyle` now defaults to _excluding_ JavaScript features.
 
-  - To enable JavaScript-based enhancements, you must explicitly configure them using [Advanced Options](Advanced-Options#modern-themes-only-features).
+  - To enable JavaScript-based enhancements, you must explicitly configure them using [Advanced Options](Advanced-Options#modern-themes-only).
 
 - **Migration Guide**:
 

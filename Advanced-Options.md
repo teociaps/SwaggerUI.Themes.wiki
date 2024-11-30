@@ -30,7 +30,7 @@ app.UseSwaggerUi(ModernStyle.Dark, settings =>
 ![sticky operations gif]
 
 
-## Modern Themes Only Features
+## Modern Themes Only
 
 The Modern theme also offers additional features for an enhanced user experience.
 
