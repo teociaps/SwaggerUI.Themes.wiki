@@ -1,4 +1,6 @@
-Customize the Swagger UI in your ASP.NET Core application by applying custom styles using the following methods.
+You can customize the Swagger UI in your ASP.NET Core application by either creating a new theme from scratch by overriding CSS classes or by utilizing [CSS variables](#predefined-css-variables).
+
+This allows you to modify the appearance of the Swagger UI theme, whether you're using the base Classic or Modern style as a starting point.
 
 
 ## Inline CSS Styles
@@ -15,8 +17,8 @@ app.UseSwaggerUI(cssContent, options => ...);
 app.UseSwaggerUi(cssContent, settings => ...);
 ```
 
-> [!NOTE]
-> Inline styles are limited and do not support [Advanced Options](Advanced-Options).
+> [!IMPORTANT]
+> Inline styles are limited and do not support [Predefined CSS Variables](#predefined-css-variables) and [Advanced Options](Advanced-Options), and they cannot inherit from Classic or Modern styles directly, unlike the following methods below.
 
 
 ## Embedded CSS Files
@@ -90,3 +92,12 @@ app.UseSwaggerUI(customStyle, options => ...);
 // NSwag
 app.UseSwaggerUi(customStyle, settings => ...);
 ```
+
+
+## Predefined CSS Variables
+
+**SwaggerUI.Themes** provides a comprehensive set of predefined **CSS variables** for both Classic and Modern styles. These variables allow you to tweak various UI components without needing to modify the core theme directly.
+
+For a complete list of available CSS variables, refer to the [CSS Variables](CSS-Variables) section and follow the examples and instructions to fit your design needs.
+
+By layering these CSS variables on top of [embedded files](#embedded-css-files) or [custom style classes](#custom-style-classes), you can create a fully personalized Swagger UI experience without the need for complex customizations or core theme modifications.

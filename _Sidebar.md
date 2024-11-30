@@ -13,6 +13,7 @@
   - [Inline CSS Styles](Custom-Styles#inline-css-styles)
   - [Embedded CSS Files](Custom-Styles#embedded-css-files)
   - [Custom Style Classes](Custom-Styles#custom-style-classes)
+  - [CSS Variables](Custom-Styles#predefined-css-variables)
 - [Advanced Options](Advanced-Options)
   - [Both Classic and Modern Themes](Advanced-Options#available-for-both-classic-and-modern-themes)
     - [Sticky Operations](Advanced-Options#1-sticky-operations)
