@@ -72,3 +72,12 @@ Customize your NSwag API documentation UI by using **NSwag.AspNetCore.Themes** i
 ## Example Project
 
 Take a look to the NSwag-based sample project [here](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.NSwag).
+
+
+# Troubleshooting
+
+**Styles and JavaScript resources are cached by default.**
+
+If changes to a style or settings are not reflected immediately:
+- Refresh your browser cache.
+- Clear local storage to ensure the latest version is loaded.

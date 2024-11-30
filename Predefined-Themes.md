@@ -2,6 +2,7 @@ Customize your API documentation interface with a variety of pre-defined **Class
 
 
 ## Classics
+
 The Classic styles replicate the familiar Swagger UI aesthetics while providing themed options to better match your application's branding or personal preferences.
 
 | Dark | Forest | DeepSea | Desert |
@@ -15,6 +16,7 @@ The Classic styles replicate the familiar Swagger UI aesthetics while providing 
 
 
 ## Moderns
+
 The Modern styles enhance Swagger UI with a fresh and contemporary design, adding subtle animations and support for improved customization.
 
 | Light | Dark | Forest |
