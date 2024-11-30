@@ -11,7 +11,7 @@
 ## Features
 - [Easy Integration](Getting-Started): install the package and add style parameters to the existing Swagger UI setup for a seamless upgrade.
 
-- [Predefined Styles](Predefined-Styles): choose from a variety of themes to customize the Swagger documentation interface. Options include a default style that preserves the classic Swagger UI look, along with fresh, modern styles.
+- [Predefined Themes](Predefined-Themes): choose from a variety of themes to customize the Swagger documentation interface. Options include a default style that preserves the classic Swagger UI look, along with fresh, modern styles.
 
 - [Custom Styles](Custom-Styles): design your own Swagger UI style by either extending the classic or modern base styles or creating a completely new look
 
