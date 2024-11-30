@@ -21,4 +21,3 @@
     - [Back to Top Button](Advanced-Options#3-back-to-top-button)
     - [Expand/Collapse All Operations](Advanced-Options#4-expandcollapse-all-operations)
   - [Compatibility](Advanced-Options#compatibility)
- 

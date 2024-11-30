@@ -33,7 +33,7 @@ Customize your Swashbuckle API documentation UI by using **AspNetCore.SwaggerUI.
 
 ## Example Project
 
-Take a look to the Swashbuckle-based sample project [here](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.Swashbuckle).
+Take a look to the [Swashbuckle-based sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.Swashbuckle).
 
 
 # NSwag.AspNetCore
@@ -71,7 +71,7 @@ Customize your NSwag API documentation UI by using **NSwag.AspNetCore.Themes** i
 
 ## Example Project
 
-Take a look to the NSwag-based sample project [here](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.NSwag).
+Take a look to the [NSwag-based sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.NSwag).
 
 
 # Troubleshooting

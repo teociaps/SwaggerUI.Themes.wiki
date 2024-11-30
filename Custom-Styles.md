@@ -1,5 +1,6 @@
 Customize the Swagger UI in your ASP.NET Core application by applying custom styles using the following methods.
 
+
 ## Inline CSS Styles
 
 Quickly apply custom CSS directly as a string:

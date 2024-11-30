@@ -1,5 +1,6 @@
 This section highlights key breaking changes introduced in major version updates of the library. Be sure to review these carefully when upgrading to ensure smooth transitions and avoid unexpected behavior.
 
+
 ## Version 1.0.0 → 2.0.0
 
 ### Removal of `NoJsModernStyle`
@@ -36,4 +37,4 @@ This section highlights key breaking changes introduced in major version updates
 
 - **Migration Guide**:
 
-  - Update all references to use the new namespace to maintain compatibility with version 1.0.0 and beyond
+  - Update all references to use the new namespace to maintain compatibility with version 1.0.0 and beyond.

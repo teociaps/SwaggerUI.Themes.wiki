@@ -1,5 +1,6 @@
 Unlock new capabilities in your Swagger documentation with advanced features for both the Classic and Modern themes, designed to improve navigation, usability, and accessibility for developers interacting with your API documentation.
 
+
 ## Available for Both Classic and Modern Themes
 
 ### 1. Sticky Operations
@@ -27,6 +28,7 @@ app.UseSwaggerUi(ModernStyle.Dark, settings =>
 **Visual example:**
 
 ![sticky operations gif]
+
 
 ## Modern Themes Only Features
 
