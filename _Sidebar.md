@@ -9,4 +9,7 @@
   - [Classics](https://github.com/teociaps/SwaggerUI.Themes/wiki/Predefined-Themes#classics)
   - [Moderns](https://github.com/teociaps/SwaggerUI.Themes/wiki/Predefined-Themes#moderns)
 - [Custom Styles](https://github.com/teociaps/SwaggerUI.Themes/wiki/Custom-Styles)
+  - [Inline CSS Styles](https://github.com/teociaps/SwaggerUI.Themes/wiki/Custom-Styles#inline-css-styles)
+  - [Embedded CSS Files](https://github.com/teociaps/SwaggerUI.Themes/wiki/Custom-Styles#embedded-css-files)
+  - [Custom Style Classes](https://github.com/teociaps/SwaggerUI.Themes/wiki/Custom-Styles#custom-style-classes)
 - [Advanced Options](https://github.com/teociaps/SwaggerUI.Themes/wiki/Advanced-Options)
