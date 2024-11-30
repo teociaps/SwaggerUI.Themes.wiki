@@ -1,6 +1,5 @@
 This section highlights key breaking changes introduced in major version updates of the library. Be sure to review these carefully when upgrading to ensure smooth transitions and avoid unexpected behavior.
 
-
 ## Version 1.0.0 → 2.0.0
 
 ### Removal of `NoJsModernStyle`
@@ -21,6 +20,7 @@ This section highlights key breaking changes introduced in major version updates
 
   - Use [Advanced Options](Advanced-Options#enable-all-advanced-options-simultaneously) to enable JavaScript-based features if needed.
 
+<hr>
 
 ## Version 0.x.x → 1.0.0
 
