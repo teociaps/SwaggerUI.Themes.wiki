@@ -139,7 +139,7 @@ app.UseSwaggerUi(ModernStyle.Dark, settings =>
 
 These features work seamlessly with both _Swashbuckle_ and _NSwag_, and they **automatically adapt based on the selected theme** (Classic or Modern).
 
-Simply choose the theme that suits your documentation style and enable the features that best enhance your user's experience
+Simply choose the theme that suits your documentation style and enable the features that best enhance your user's experience.
 
 
 

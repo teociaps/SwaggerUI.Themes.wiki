@@ -45,6 +45,7 @@ The Modern styles enhance Swagger UI with a fresh and contemporary design, addin
 
 
 
+
 [Dark Style Example Image]: https://github.com/teociaps/SwaggerUI.Themes/blob/main/samples/screenshots/default-dark.png
 [Forest Style Example Image]: https://github.com/teociaps/SwaggerUI.Themes/blob/main/samples/screenshots/default-forest.png
 [DeepSea Style Example Image]: https://github.com/teociaps/SwaggerUI.Themes/blob/main/samples/screenshots/default-deepsea.png

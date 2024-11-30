@@ -79,5 +79,7 @@ Take a look to the NSwag-based sample project [here](https://github.com/teociaps
 **Styles and JavaScript resources are cached by default.**
 
 If changes to a style or settings are not reflected immediately:
+
 - Refresh your browser cache.
+
 - Clear local storage to ensure the latest version is loaded.
