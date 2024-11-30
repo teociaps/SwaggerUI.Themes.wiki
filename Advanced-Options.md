@@ -116,7 +116,7 @@ app.UseSwaggerUi(ModernStyle.Dark, settings =>
 
 ## Enable All Advanced Options Simultaneously
 
-To enable all of the above features at once, you can use the EnableAllAdvancedOptions() method. This will activate all the modern UI enhancements and improve the usability of your Swagger documentation.
+To enable all of the above features at once, you can use the `EnableAllAdvancedOptions()` method. This will activate all the modern UI enhancements and improve the usability of your Swagger documentation.
 
 **Code example:**
 
