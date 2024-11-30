@@ -9,7 +9,7 @@ To apply these variables, simply add them to the `:root` selector in your custom
 | Placeholder | Value | Examples |
 | ----------- | ----- | -------- |
 | `<color>`   | A color, which can be solid, semi-transparent or transparent. | `#fff`, `red`, `rgba(136, 170, 212, .50)`, `hsla(0, 0%, 100%, .14)`, `transparent` |
-| `<image/svg>` | An image or icon to show | `data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path fill="%23aaa" fill-rule="evenodd" d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>` |
+| `<image/svg>` | An image or icon to show. | `data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><path fill="%23aaa" fill-rule="evenodd" d="M10 6 8.59 7.41 13.17 12l-4.58 4.59L10 18l6-6z"/></svg>` |
 
 
 ## Classic CSS Variables
