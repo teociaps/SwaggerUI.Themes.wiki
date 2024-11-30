@@ -386,7 +386,7 @@ This will change the background color of the entire page and the main theme colo
 
 ### Customization Example
 
-To customize the background color and main theme color of the Swagger UI, you would use the following CSS variables:
+To customize the background color, main theme color, and the pinned topbar of the Swagger UI, you would use the following CSS variables:
 
 ```css
 :root {
