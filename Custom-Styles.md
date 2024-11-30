@@ -1,6 +1,6 @@
 Customize the Swagger UI in your ASP.NET Core application by applying custom styles using the following methods.
 
-# Inline CSS Styles
+## Inline CSS Styles
 
 Quickly apply custom CSS directly as a string:
 
@@ -18,7 +18,7 @@ app.UseSwaggerUi(cssContent, settings => ...);
 > Inline styles are limited and do not support [Advanced Options](Advanced-Options).
 
 
-# Embedded CSS Files
+## Embedded CSS Files
 
 Embed your CSS file as a resource in your project and apply it as follows:
 
@@ -41,16 +41,16 @@ Embed your CSS file as a resource in your project and apply it as follows:
 > Files having the name starting with _"classic."_ or _"modern."_ automatically apply a corresponding base style.
 >
 > - _"classic."_ applies a traditional theme.
-> - _"modern."_ enables advanced JS features and modern themes.
+> - _"modern."_ enables [advanced JS features](Advanced-Options#) and modern themes.
 >
 > This naming simplifies creating styles based on [predefined themes](Predefined-Themes).
 
 
-# Custom Style Classes
+## Custom Style Classes
 
 Another powerful customization option is to create a style by inheriting from the `Style` or `ModernStyle` base classes.
 
-This approach allows you to define new styles that automatically incorporate common base styles and, for modern themes, enable JavaScript-related features.
+This approach allows you to define new styles that automatically incorporate common base styles and, for modern themes, enable [JavaScript-related features](Advanced-Options#).
 
 Here's how to create a custom style:
 
