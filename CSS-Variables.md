@@ -14,7 +14,7 @@ To apply these variables, simply add them to the `:root` selector in your custom
 
 ## Classic CSS Variables
 
-```css
+```scss
 --body-background-color: <color>;
 --swagger-main-color: <color>;
 /* Loading */
@@ -199,7 +199,7 @@ This will change the background color of the entire page and the main theme colo
 
 ## Modern CSS Variables
 
-```css
+```scss
 --scrollbar-thumb-color: <color>;
 --scrollbar-thumb-hover-color: <color>;
 --body-background-color: <color>;
