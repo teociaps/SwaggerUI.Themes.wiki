@@ -1,85 +1,230 @@
-# Swashbuckle.AspNetCore.SwaggerUI
+Welcome to **SwaggerUI.Themes**! This guide will help you integrate beautiful themes into your Swagger UI documentation in minutes.
 
-Customize your Swashbuckle API documentation UI by using **AspNetCore.SwaggerUI.Themes** in ASP.NET Core:
+## Installation
 
-1. Install the package using .NET CLI or NuGet Package Manager:
+Choose your package based on your Swagger implementation:
 
-   ```bash
-   dotnet add package AspNetCore.SwaggerUI.Themes
-   ```
+| Implementation                                     | Package Name                  | NuGet Command                                    |
+| -------------------------------------------------- | ----------------------------- | ------------------------------------------------ |
+| [**Swashbuckle**](#swashbuckleaspnetcoreswaggerui) | `AspNetCore.SwaggerUI.Themes` | `dotnet add package AspNetCore.SwaggerUI.Themes` |
+| [**NSwag**](#nswagaspnetcore)                      | `NSwag.AspNetCore.Themes`     | `dotnet add package NSwag.AspNetCore.Themes`     |
 
-   or
+Or use the NuGet Package Manager:
 
-   ```bash
-   Install-Package AspNetCore.SwaggerUI.Themes
-   ```
+```bash
+# Swashbuckle
+Install-Package AspNetCore.SwaggerUI.Themes
 
-2. In your `Program.cs` file, add the style through the `Style` or `ModernStyle` class as new parameter of `app.UseSwaggerUI()` method:
+# NSwag
+Install-Package NSwag.AspNetCore.Themes
+```
 
-   ```csharp
-   using AspNetCore.Swagger.Themes;
+## Swashbuckle.AspNetCore.SwaggerUI
 
-   ...
+### Basic Setup
 
-   app.UseSwaggerUI(ModernStyle.Dark, options => ...);
-   ```
+Add a theme to your existing Swagger UI configuration:
 
-   This code enables the chosen theme for Swagger UI in your application.
+```csharp
+using AspNetCore.Swagger.Themes;
+
+// In Program.cs
+app.UseSwaggerUI(Theme.Dark);
+```
+
+### With Options
+
+You can still configure Swagger UI options as usual:
+
+```csharp
+app.UseSwaggerUI(Theme.Dark, options =>
+{
+    options.SwaggerEndpoint("/swagger/v1/swagger.json", "My API V1");
+    options.RoutePrefix = string.Empty; // Serve at root
+});
+```
+
+### Enable Advanced Features
+
+Unlock additional UI enhancements:
+
+```csharp
+app.UseSwaggerUI(Theme.Dark, options =>
+{
+    options.SwaggerEndpoint("/swagger/v1/swagger.json", "My API V1");
+
+    // Enable all advanced features
+    options.EnableAllAdvancedOptions();
+
+    // Or enable individually:
+    // options.EnablePinnableTopbar();
+    // options.ShowBackToTopButton();
+    // options.EnableStickyOperations();
+    // options.EnableExpandOrCollapseAllOperations();
+    // options.EnableThemeSwitcher();
+});
+```
+
+See [Advanced Options](Advanced-Options) for details on all available features.
+
+### Browse Themes
+
+Explore built-in themes ready to use. [View all themes →](Predefined-Themes)
 
 > [!NOTE]
-> Using the `InjectStylesheet()` method in the Swagger UI configuration will override the provided style.
->
-> See [here](Custom-Styles) how to inject custom styles.
+> Using `InjectStylesheet()` could have unintended effects. See [Custom Themes](Custom-Themes) for proper custom styling.
 
-## Example Project
+### Example Project
 
-Take a look to the [Swashbuckle-based sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.Swashbuckle).
+Explore the [Swashbuckle sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.Swashbuckle) for a complete working example.
 
+## NSwag.AspNetCore
 
-# NSwag.AspNetCore
+### Basic Setup
 
-Customize your NSwag API documentation UI by using **NSwag.AspNetCore.Themes** in ASP.NET Core:
+Add a theme to your existing Swagger UI configuration:
 
-1. Install the package using .NET CLI or NuGet Package Manager:
+```csharp
+using AspNetCore.Swagger.Themes;
 
-   ```bash
-   dotnet add package NSwag.AspNetCore.Themes
-   ```
+// In Program.cs
+app.UseSwaggerUi(Theme.Dark);
+```
 
-   or
+### With Settings
 
-   ```bash
-   Install-Package NSwag.AspNetCore.Themes
-   ```
+You can still configure NSwag settings as usual:
 
-2. In your `Program.cs` file, add the style through the `Style` or `ModernStyle` class as new parameter of `app.UseSwaggerUi()` method:
+```csharp
+app.UseSwaggerUi(Theme.Dark, settings =>
+{
+    settings.Path = "/swagger";
+    settings.DocumentPath = "/swagger/v1/swagger.json";
+});
+```
 
-   ```csharp
-   using AspNetCore.Swagger.Themes;
+### Enable Advanced Features
 
-   ...
+Unlock additional UI enhancements:
 
-   app.UseSwaggerUi(ModernStyle.Dark, settings => ...);
-   ```
+```csharp
+app.UseSwaggerUi(Theme.Dark, settings =>
+{
+    settings.Path = "/swagger";
 
-   This code enables the chosen theme for Swagger UI in your application.
+    // Enable all advanced features
+    settings.EnableAllAdvancedOptions();
+
+    // Or enable individually:
+    // settings.EnablePinnableTopbar();
+    // settings.ShowBackToTopButton();
+    // settings.EnableStickyOperations();
+    // settings.EnableExpandOrCollapseAllOperations();
+    // settings.EnableThemeSwitcher();
+});
+```
+
+See [Advanced Options](Advanced-Options) for details on all available features.
+
+### Browse Themes
+
+Explore built-in themes ready to use. [View all themes →](Predefined-Themes)
 
 > [!NOTE]
-> Setting the `CustomInlineStyles` property while configuring the NSwag settings will override the provided style.
->
-> See [here](Custom-Styles) how to inject custom styles.
+> Setting `CustomInlineStyles` could have unintended effects. See [Custom Themes](Custom-Themes) for proper custom styling.
 
-## Example Project
+### Example Project
 
-Take a look to the [NSwag-based sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.NSwag).
+Explore the [NSwag sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.NSwag) for a complete working example.
 
+## Troubleshooting
 
-# Troubleshooting
+### • Changes Not Appearing
 
-**Styles and JavaScript resources are cached by default.**
+**Styles and JavaScript resources are cached by browsers.**
 
-If changes to a style or settings are not reflected immediately:
+If your theme changes aren't showing:
 
-- Refresh your browser cache.
+1. **Clear browser cache** and reload
 
-- Clear local storage to ensure the latest version is loaded.
+2. **Clear local storage**:
+
+   - Open browser DevTools (F12)
+   - Go to Application/Storage tab
+   - Clear Local Storage for your site
+
+3. **Restart your application** to ensure resources are reloaded
+
+### • Theme Not Loading
+
+**Check your configuration**:
+
+```csharp
+// ✅ Correct
+app.UseSwaggerUI(Theme.Dark, options => ...);
+```
+
+**If using custom themes**, ensure:
+
+- CSS files are set as **Embedded Resources**
+- Files are in the `SwaggerThemes` folder or in the same folder as the custom Theme class
+- Namespace matches your project structure
+
+### • Advanced Features Not Working
+
+**Make sure you're enabling them**:
+
+```csharp
+// Features must be explicitly enabled
+app.UseSwaggerUI(Theme.Dark, options =>
+{
+    options.EnableAllAdvancedOptions(); // All or individual features
+});
+```
+
+**Check browser console** (F12) for JavaScript errors.
+
+### • Still Having Issues?
+
+1. Check the [Known Issues](Known-Issues) page for documented limitations
+2. Check the [GitHub issues](https://github.com/teociaps/SwaggerUI.Themes/issues) for similar problems
+3. Review the [Migration Guide](Migration-Guide) if upgrading
+4. Open a new issue with:
+   - Your package version
+   - Framework version (.NET 6/7/8)
+   - Minimal code example
+   - Browser console errors (if any)
+
+## Next Steps
+
+- [Explore All Features](Features) - See everything SwaggerUI.Themes can do
+- [Explore Predefined Themes](Predefined-Themes) - See all available themes
+- [Create Custom Themes](Custom-Themes) - Build your own theme
+- [Enable Advanced Options](Advanced-Options) - Enhance your UI
+- [Use CSS Variables](CSS-Variables) - Fine-tune theme colors
+
+## Quick Reference
+
+### Swashbuckle
+
+```csharp
+using AspNetCore.Swagger.Themes;
+
+app.UseSwaggerUI(Theme.Dark, options =>
+{
+    options.SwaggerEndpoint("/swagger/v1/swagger.json", "My API V1");
+    options.EnableAllAdvancedOptions();
+});
+```
+
+### NSwag
+
+```csharp
+using AspNetCore.Swagger.Themes;
+
+app.UseSwaggerUi(Theme.Dark, settings =>
+{
+    settings.Path = "/swagger";
+    settings.EnableAllAdvancedOptions();
+});
+```

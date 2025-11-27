@@ -1,24 +1,35 @@
-**Quick Links**
+[🏠 Home](Home)
 
-- [Breaking Changes](Breaking-Changes)
-- [Home](Home)
-- [Getting Started](Getting-Started)
-  - [Swashbuckle.AspNetCore.SwaggerUI](Getting-Started#swashbuckleaspnetcoreswaggerui)
-  - [NSwag.AspNetCore](Getting-Started#nswagaspnetcore)
-  - [Troubleshooting](Getting-Started#troubleshooting)
+**🚀 Getting Started**
+
+- [Installation & Setup](Getting-Started)
+- [Quick Start Examples](Getting-Started#quick-reference)
+- [Troubleshooting](Getting-Started#troubleshooting)
+- [Known Issues](Known-Issues)
+
+**✨ Features**
+
+- [Overview](Features)
 - [Predefined Themes](Predefined-Themes)
-  - [Classics](Predefined-Themes#classics)
-  - [Moderns](Predefined-Themes#moderns)
-- [Custom Styles](Custom-Styles)
-  - [Inline CSS Styles](Custom-Styles#inline-css-styles)
-  - [Embedded CSS Files](Custom-Styles#embedded-css-files)
-  - [Custom Style Classes](Custom-Styles#custom-style-classes)
-  - [CSS Variables](Custom-Styles#predefined-css-variables)
+- [Creating Custom Themes](Custom-Themes)
+  - [Theme Classes](Method-Theme-Classes) ⭐
+  - [Embedded Files](Method-Embedded-Files)
+  - [Standalone Themes](Method-Standalone-Themes)
+  - [Inline CSS](Method-Inline-CSS)
 - [Advanced Options](Advanced-Options)
-  - [Both Classic and Modern Themes](Advanced-Options#available-for-both-classic-and-modern-themes)
-    - [Sticky Operations](Advanced-Options#1-sticky-operations)
-  - [Modern Themes Only](Advanced-Options#modern-themes-only)
-    - [Pinnable Topbar](Advanced-Options#2-pinnable-topbar)
-    - [Back to Top Button](Advanced-Options#3-back-to-top-button)
-    - [Expand/Collapse All Operations](Advanced-Options#4-expandcollapse-all-operations)
-  - [Compatibility](Advanced-Options#compatibility)
+  - [Dynamic Theme Switcher](Feature-Dynamic-Theme-Switcher) 🔥
+  - [Sticky Operations](Feature-Sticky-Operations)
+  - [Pinnable Topbar](Feature-Pinnable-Topbar)
+  - [Back to Top Button](Feature-Back-To-Top)
+  - [Expand/Collapse All](Feature-Expand-Collapse)
+- [CSS Variables Reference](CSS-Variables)
+
+**📖 Migration Guides**
+
+- [Overview](Migration-Guide)
+- [v2.x → v3.0](Migration-v3)
+  - [API Changes](Migration-v3#api-changes)
+  - [Quick Migration](Migration-v3#quick-migration-guide)
+  - [New Features](Migration-v3#new-features-in-v30)
+- [v1.x → v2.0](Migration-v2)
+- [v0.x → v1.0](Migration-v1)
