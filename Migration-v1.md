@@ -2,7 +2,16 @@
 
 This guide helps you migrate from SwaggerUI.Themes v0.x to v1.0.
 
-## Breaking Changes
+## Contents
+
+- [Breaking Changes](#️-breaking-changes)
+- [Migration Steps](#migration-steps)
+- [Automated Migration](#automated-migration)
+- [Migration Checklist](#migration-checklist)
+- [Upgrading Further?](#upgrading-further)
+- [Need Help?](#need-help)
+
+## ⚠️ Breaking Changes
 
 ### Namespace Update
 
@@ -10,8 +19,8 @@ This guide helps you migrate from SwaggerUI.Themes v0.x to v1.0.
 
 The namespace was updated for consistency with the broader library structure.
 
-| Old Namespace (v0.x) | New Namespace (v1.0+) |
-|----------------------|------------------------|
+| Old Namespace (v0.x)          | New Namespace (v1.0+)       |
+| ----------------------------- | --------------------------- |
 | `AspNetCore.SwaggerUI.Themes` | `AspNetCore.Swagger.Themes` |
 
 **Why:**
@@ -41,12 +50,21 @@ using AspNetCore.Swagger.Themes;
 app.UseSwaggerUI(Style.Dark);
 ```
 
+### No Other Changes
+
+Everything else remains the same:
+
+- ✅ Same class names (`Style`, `ModernStyle`)
+- ✅ Same theme properties (`.Dark`, `.Light`, etc.)
+- ✅ Same configuration methods
+- ✅ Same features and functionality
+
 ## Automated Migration
 
 Use your IDE's find-and-replace:
 
-| Find | Replace |
-|------|---------|
+| Find                                 | Replace                            |
+| ------------------------------------ | ---------------------------------- |
 | `using AspNetCore.SwaggerUI.Themes;` | `using AspNetCore.Swagger.Themes;` |
 
 **Scope:** Entire solution
@@ -57,14 +75,6 @@ Use your IDE's find-and-replace:
 - [ ] Build your project
 - [ ] Verify no compiler errors
 - [ ] Test your application
-
-## No Other Changes
-
-Everything else remains the same:
-- ✅ Same class names (`Style`, `ModernStyle`)
-- ✅ Same theme properties (`.Dark`, `.Light`, etc.)
-- ✅ Same configuration methods
-- ✅ Same features and functionality
 
 ## Upgrading Further?
 

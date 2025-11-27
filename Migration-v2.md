@@ -2,7 +2,19 @@
 
 This guide helps you migrate from SwaggerUI.Themes v1.x to v2.0.
 
-## Breaking Changes
+## Contents
+
+- [Breaking Changes](#️-breaking-changes)
+- [Migration Steps](#migration-steps)
+  - [Step 1: Replace `NoJsModernStyle` with `ModernStyle`](#step-1-replace-nojsmodernstyle-with-modernstyle)
+  - [Step 2: Enable JavaScript Features (if needed)](#step-2-enable-javascript-features-if-needed)
+- [Default Behavior Change](#default-behavior-change)
+- [Migration Checklist](#migration-checklist)
+- [Complete Example](#complete-example)
+- [Upgrading to v3.0?](#upgrading-to-v30)
+- [Need Help?](#need-help)
+
+## ⚠️ Breaking Changes
 
 ### Removal of `NoJsModernStyle`
 
@@ -40,7 +52,7 @@ app.UseSwaggerUI(ModernStyle.Dark, options =>
     options.ShowBackToTopButton();
     options.EnableStickyOperations();
     options.EnableExpandOrCollapseAllOperations();
-    
+
     // Or enable all at once:
     // options.EnableAllAdvancedOptions();
 });
@@ -48,10 +60,10 @@ app.UseSwaggerUI(ModernStyle.Dark, options =>
 
 ## Default Behavior Change
 
-| Class | v1.x Behavior | v2.0 Behavior |
-|-------|---------------|---------------|
-| `ModernStyle` | ✅ JavaScript enabled | ❌ JavaScript disabled (opt-in) |
-| `NoJsModernStyle` | ❌ JavaScript disabled | ⛔ Removed - use `ModernStyle` |
+| Class             | v1.x Behavior          | v2.0 Behavior                   |
+| ----------------- | ---------------------- | ------------------------------- |
+| `ModernStyle`     | ✅ JavaScript enabled  | ❌ JavaScript disabled (opt-in) |
+| `NoJsModernStyle` | ❌ JavaScript disabled | ⛔ Removed - use `ModernStyle`  |
 
 > [!NOTE]
 > In v2.0, `ModernStyle` defaults to **no JavaScript** unless you explicitly enable features.
@@ -93,21 +105,17 @@ app.UseSwaggerUI(ModernStyle.Dark, options =>
 });
 ```
 
+## Upgrading to v3.0?
+
+If you're migrating from v1.x directly to v3.0, you'll also need to apply the v3.0 changes:
+
+- **[v2.x → v3.0 Migration Guide](Migration-v3)**
+
 ## Need Help?
 
 - Check the [Getting Started](Getting-Started) guide
 - Open an [issue on GitHub](https://github.com/teociaps/SwaggerUI.Themes/issues)
 - Review the [Advanced Options](Advanced-Options) documentation
-
-## Upgrading to v3.0?
-
-If you're migrating from v1.x directly to v3.0, you'll also need to apply the v3.0 changes:
-
-**[See v3.0 Migration Guide](Migration-v3)**
-
-The v3.0 changes include:
-- `ModernStyle` → `Theme` rename
-- Additional new features
 
 ---
 

@@ -4,37 +4,38 @@ Welcome to the SwaggerUI.Themes migration guides. This page helps you upgrade be
 
 Select the guide that matches your current version:
 
-### 📦 Version 2.x → 3.0
+### 📦 Version 2.x → 3.0 (Latest)
 
 **[Migration Guide for v3.0](Migration-v3)**
 
 ⚠️ **BREAKING CHANGES** - Version 3.0 introduces significant API changes.
 
 **Key Changes:**
+
 - `Style` → `Theme` API rename
 - Unified theme system (no more classic vs modern)
 - New standalone themes capability
 - `useMinified` parameter added
 
-**Estimated Migration Time:** 15-30 minutes
+---
 
 ### 📦 Version 1.x → 2.0
 
 **[Migration Guide for v2.0](Migration-v2)**
 
-**Key Changes:**
+**⚠️ BREAKING CHANGES:**
+
 - `NoJsModernStyle` class removed
 
-**Estimated Migration Time:** 5-10 minutes
+---
 
-### 📦 Version 0.x → 1.0
+### 📦 Version 0.x → 1.0 (Initial)
 
 **[Migration Guide for v1.0](Migration-v1)**
 
-**Key Changes:**
-- Namespace update
+**⚠️ BREAKING CHANGES:**
 
-**Estimated Migration Time:** 5 minutes
+- Namespace update
 
 ## Quick Version Check
 
