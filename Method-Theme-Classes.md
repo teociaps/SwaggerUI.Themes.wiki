@@ -4,7 +4,7 @@ Create theme classes for a type-safe, object-oriented approach with full IDE sup
 
 ## Overview
 
-Theme classes are the **recommended way** to create custom themes. They provide the most powerful and flexible approach with compile-time safety, IntelliSense support, auto-discovery for theme switcher, and easy reusability across your application.
+Theme classes are the **recommended way** to create custom themes. They provide the most powerful and flexible approach with compile-time safety, auto-discovery for theme switcher, and easy reusability across your application.
 
 > [!TIP]
 > **This is the recommended approach** for production applications. Theme Classes offer all features of Embedded Files plus type-safety, flexible folder location, and automatic theme switcher discovery.
@@ -43,12 +43,22 @@ YourProject/
 > [!TIP]
 > **Key advantage over Embedded Files:** You don't need to specify the assembly when using Theme Classes - the library automatically resolves it from the class. You also have complete freedom over folder naming and location.
 
-## Organizing Themes in Subfolders
+## Build Configuration
 
-Organize your themes in nested subfolders for better structure and maintainability.
+Ensure CSS files are embedded in your `.csproj`. The path depends on where you placed your theme class and styles:
+
+```xml
+<ItemGroup>
+  <!-- If using custom folder (e.g., Themes/Styles/) -->
+  <EmbeddedResource Include="Themes\Styles\your-theme.css" />
+
+  <!-- If using SwaggerThemes folder -->
+  <EmbeddedResource Include="SwaggerThemes\your-theme.css" />
+</ItemGroup>
+```
 
 > [!TIP]
-> See [Custom Themes - Organizing Your Themes](Custom-Themes#organizing-your-themes) for complete folder structure patterns, build configuration, and best practices.
+> See [Custom Themes - Organizing Your Themes](Custom-Themes#organizing-your-themes) for nested folder structure patterns and standalone variant setup.
 
 ## Usage
 
@@ -68,18 +78,26 @@ app.UseSwaggerUI(CustomTheme.Minimal, options =>
 ✅ **No assembly required** - Unlike Embedded Files, no need to pass `Assembly.GetExecutingAssembly()`  
 ✅ **Flexible location** - Place themes anywhere, not limited to `SwaggerThemes` folder  
 ✅ **Type-safe** - Compile-time checking prevents typos  
-✅ **IntelliSense support** - Auto-completion in IDE  
 ✅ **Reusable** - Define once, use anywhere in your application  
 ✅ **All features available** - Advanced options, CSS variables, theme switcher  
 ✅ **Organized** - Clean, structured project layout  
 ✅ **Refactoring-friendly** - Rename safely with IDE tools
 
-## Controlling Minification
+## Minification
 
-Theme Classes provide a `useMinified` parameter to easily switch between development and minified CSS files.
+You can use minified CSS files for better performance. The library does **not** automatically minify your CSS - you need to create minified versions yourself.
 
-> [!NOTE]
-> The library does **not** automatically minify your CSS files. You need to create both `.css` and `.min.css` versions yourself and embed them as resources.
+**Creating minified files:**
+
+Use tools like:
+
+- [csso-cli](https://github.com/css/csso-cli): `csso corporate.css -o corporate.min.css`
+- [PostCSS + cssnano](https://cssnano.co/): `postcss corporate.css -o corporate.min.css --use cssnano`
+- Online tools: [CSS Minifier](https://cssminifier.com/)
+
+### Controlling Minification
+
+Theme Classes provide a `useMinified` parameter to easily switch between regular and minified CSS files.
 
 Use the `useMinified` parameter to control which CSS file is loaded:
 
@@ -91,7 +109,7 @@ public class CustomTheme : Theme
     {
     }
 
-    // For development (no minification)
+    // No minification
     public static CustomTheme Dev => new CustomTheme("my-theme.css", useMinified: false);
 }
 ```
@@ -116,8 +134,7 @@ new CustomTheme("my-theme.min.css", useMinified: false)
 ```csharp
 public class SmartTheme : Theme
 {
-    public SmartTheme()
-        : base("my-theme.css", useMinified: !Debugger.IsAttached)
+    public SmartTheme() : base("my-theme.css", useMinified: !Debugger.IsAttached)
     {
         // Uses .css when debugging, .min.css in production
     }
@@ -242,49 +259,6 @@ app.UseSwaggerUI(CompanyThemes.Corporate, options =>
 ```
 
 Learn more about [theme switcher configuration](Feature-Dynamic-Theme-Switcher#configuration-options).
-
-## Build Configuration
-
-Ensure CSS files are embedded in your `.csproj`. The path depends on where you placed your theme class and styles:
-
-```xml
-<ItemGroup>
-  <!-- If using custom folder (e.g., Themes/Styles/) -->
-  <EmbeddedResource Include="Themes\\Styles\\*.css" />
-
-  <!-- If using SwaggerThemes folder -->
-  <EmbeddedResource Include="Themes\\SwaggerThemes\\*.css" />
-
-  <!-- For nested folders (recursively include all CSS files) -->
-  <EmbeddedResource Include="Themes\\**\\*.css" />
-</ItemGroup>
-```
-
-> [!TIP]
-> See [Custom Themes - Organizing Your Themes](Custom-Themes#organizing-your-themes) for nested folder structure patterns and standalone variant setup.
-
-## Minifying CSS
-
-Use a CSS minifier to generate `.min.css` files:
-
-### Using csso (CLI)
-
-```bash
-npm install -g csso-cli
-csso corporate.css -o corporate.min.css
-```
-
-### Using PostCSS
-
-```bash
-npm install -g postcss postcss-cli cssnano
-postcss corporate.css -o corporate.min.css --use cssnano
-```
-
-### Using Online Tools
-
-- [CSS Minifier](https://cssminifier.com/)
-- [CSS Compressor](https://csscompressor.com/)
 
 ## Best Practices
 

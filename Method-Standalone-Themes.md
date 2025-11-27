@@ -101,6 +101,7 @@ Set the CSS file as **Embedded Resource** in your project.
 You can use minified CSS files for better performance. The library does **not** automatically minify your CSS - you need to create minified versions yourself.
 
 **File naming:**
+
 ```
 SwaggerThemes/
 ├── standalone.corporate.css          ← Development version
@@ -108,12 +109,13 @@ SwaggerThemes/
 ```
 
 **Usage:**
+
 ```csharp
 var assembly = Assembly.GetExecutingAssembly();
 
 // Use minified version in production
-var cssFile = builder.Environment.IsDevelopment() 
-    ? "standalone.corporate.css" 
+var cssFile = builder.Environment.IsDevelopment()
+    ? "standalone.corporate.css"
     : "standalone.corporate.min.css";
 
 app.UseSwaggerUI(assembly, cssFile, options => { });
@@ -122,6 +124,7 @@ app.UseSwaggerUI(assembly, cssFile, options => { });
 **Creating minified files:**
 
 Use tools like:
+
 - [csso-cli](https://github.com/css/csso-cli): `csso standalone.corporate.css -o standalone.corporate.min.css`
 - [PostCSS + cssnano](https://cssnano.co/)
 - Online tools: [CSS Minifier](https://cssminifier.com/)
@@ -151,7 +154,6 @@ Use when you need:
 - ✅ Complete control over all styles
 - ✅ Export to non-ASP.NET environments
 - ✅ Guaranteed stability (no inheritance changes)
-
 
 Learn more about [regular themes with embedded files](Method-Embedded-Files).
 

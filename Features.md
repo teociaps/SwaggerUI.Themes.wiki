@@ -39,12 +39,12 @@ app.UseSwaggerUI(Theme.Dark);
 
 Create your own unique themes with four different approaches (from most to least powerful):
 
-| Method                                            | Best For                     | Features                                |
-| ------------------------------------------------- | ---------------------------- | --------------------------------------- |
-| [**Theme Classes**](Method-Theme-Classes) ⭐      | Production custom themes     | Type-safe, auto-discovery, IntelliSense |
-| [**Embedded Files**](Method-Embedded-Files)       | Custom branded themes        | CSS variables, organized code           |
-| [**Standalone Themes**](Method-Standalone-Themes) | Unique, from-scratch designs | Complete independence                   |
-| [**Inline CSS**](Method-Inline-CSS)               | Quick tweaks, prototyping    | Basic styling, rapid testing            |
+| Method                                            | Best For                     | Features                      |
+| ------------------------------------------------- | ---------------------------- | ----------------------------- |
+| [**Theme Classes**](Method-Theme-Classes) ⭐      | Production custom themes     | Type-safe, auto-discovery     |
+| [**Embedded Files**](Method-Embedded-Files)       | Custom branded themes        | CSS variables, organized code |
+| [**Standalone Themes**](Method-Standalone-Themes) | Unique, from-scratch designs | Complete independence         |
+| [**Inline CSS**](Method-Inline-CSS)               | Quick tweaks, prototyping    | Basic styling, rapid testing  |
 
 📖 **[Learn more about Custom Themes →](Custom-Themes)**
 
@@ -127,9 +127,7 @@ app.UseSwaggerUI(Theme.Dark, options =>
 ### Example 2: Custom Theme + Selective Features
 
 ```csharp
-var customTheme = new CustomTheme("MyBrandTheme.css");
-
-app.UseSwaggerUI(customTheme, options =>
+app.UseSwaggerUI(CustomTheme.MyTheme, options =>
 {
     options.SwaggerEndpoint("/swagger/v1/swagger.json", "My API V1");
     options.EnablePinnableTopbar();
@@ -140,9 +138,7 @@ app.UseSwaggerUI(customTheme, options =>
 ### Example 3: Full Customization
 
 ```csharp
-var brandedTheme = new CustomTheme("CompanyBrand.css", useMinified: true);
-
-app.UseSwaggerUI(brandedTheme, options =>
+app.UseSwaggerUI(CustomTheme.Brand, options =>
 {
     options.SwaggerEndpoint("/swagger/v1/swagger.json", "My API V1");
     options.DocumentTitle = "My Company API Documentation";

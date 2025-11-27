@@ -1,4 +1,4 @@
-SwaggerUI.Themes comes with **six professionally designed themes** that work out of the box. All themes include modern features like animations, enhanced UI elements, and support for advanced options.
+SwaggerUI.Themes comes with **six professionally designed themes** that work out of the box. All themes include modern features like animations, enhanced UI elements, and support for [advanced options](Advanced-Options).
 
 ## Available Themes
 
@@ -75,44 +75,13 @@ app.UseSwaggerUI(Theme.Futuristic);
 
 ## Theme Features
 
-All themes include:
+All these themes include:
 
 - **Modern Design** - Contemporary UI with smooth animations
 - **Consistent Styling** - Unified design language across all components
 - **Performance-Optimized** - Minified CSS by default
 - **Customizable** - Override with [CSS Variables](CSS-Variables)
-
-## Advanced Features
-
-Enable additional UI enhancements on any theme:
-
-```csharp
-app.UseSwaggerUI(Theme.Forest, options =>
-{
-    options.EnableAllAdvancedOptions();
-});
-```
-
-This enables:
-
-- **Pinnable Topbar** - Keep the API info bar accessible
-- **Back to Top Button** - Quick navigation to page top
-- **Sticky Operations** - Operation tags stay visible when scrolling
-- **Expand/Collapse All** - Bulk operation management
-- **Theme Switcher** - Let users change themes at runtime
-
-Learn more in [Advanced Options](Advanced-Options).
-
-## Choosing Your Theme
-
-**Consider your use case:**
-
-- **Internal APIs**: Dark or Light for classic professional look
-- **Public APIs**: Forest, DeepSea, or Desert for distinctive branding
-- **Developer Tools**: Dark or Futuristic for modern feel
-- **Client Presentations**: Light or Forest for approachable appearance
-
-**Try multiple themes** to find the best fit for your project!
+- **Advanced Options Support** - Compatible with all [advanced features](Advanced-Options)
 
 ## Next Steps
 

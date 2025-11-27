@@ -1,6 +1,7 @@
 Create your own unique Swagger UI themes with full control over styling and behavior. Choose from multiple approaches based on your needs.
 
-> [!TIP] > **Recommended:** [Theme Classes](Method-Theme-Classes) offer the best experience with type-safety, auto-discovery, and full feature support.
+> [!TIP]
+> **Recommended:** [Theme Classes](Method-Theme-Classes) offer the best experience with type-safety, auto-discovery, and full feature support.
 
 ## Customization Methods
 
@@ -26,9 +27,9 @@ SwaggerUI.Themes offers four ways to customize your Swagger UI (from most to lea
 | **Type Safety**          | ✅ Yes                | ❌ No                   | ❌ No                   | ❌ No       |
 | **Minification**         | ✅ `useMinified` flag | ✅ Manual               | ✅ Manual               | ❌ No       |
 | **Full Control**         | ⚠️ Partial            | ⚠️ Partial              | ✅ Complete             | ⚠️ Limited  |
-| **Best For**             | Production            | Custom brands           | Unique designs          | Quick tests |
 
-> [!NOTE] > **Minification:** The library does not minify CSS files automatically. You need to create minified versions (`.min.css`) yourself and embed them as resources. Theme Classes provide a `useMinified` flag to easily switch between versions.
+> [!NOTE]
+> **Minification:** The library does not minify CSS files automatically. You need to create minified versions (`.min.css`) yourself and embed them as resources. Theme Classes provide a `useMinified` flag to easily switch between versions.
 
 ## Organizing Your Themes
 
@@ -196,7 +197,7 @@ Learn more in [Standalone Themes](Method-Standalone-Themes).
 - ✅ Building custom branded themes
 - ✅ You need CSS variables and advanced features
 - ✅ You want organized, maintainable styles
-- ✅ You want type-safe, IntelliSense-supported themes
+- ✅ You want type-safe themes
 - ✅ You want auto-discovery with theme switcher
 - ✅ You don't want to specify the assembly manually
 - ✅ You want to place themes anywhere in your project
@@ -236,3 +237,7 @@ Learn more in [Standalone Themes](Method-Standalone-Themes).
 - Check the [sample projects](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples) for working examples
 - Review [CSS Variables](CSS-Variables) for all customization options
 - Open an [issue on GitHub](https://github.com/teociaps/SwaggerUI.Themes/issues) for support
+
+---
+
+**[← Back to Features Overview](Features)**

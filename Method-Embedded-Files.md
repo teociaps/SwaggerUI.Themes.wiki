@@ -135,9 +135,10 @@ Learn more about [theme switcher configuration](Feature-Dynamic-Theme-Switcher#t
 
 ## Minification
 
-You can use minified CSS files for better performance in production. The library does **not** automatically minify your CSS - you need to create minified versions yourself.
+You can use minified CSS files for better performance. The library does **not** automatically minify your CSS - you need to create minified versions yourself.
 
 **File naming:**
+
 ```
 SwaggerThemes/
 ├── corporate.css          ← Development version
@@ -146,12 +147,13 @@ SwaggerThemes/
 ```
 
 **Usage:**
+
 ```csharp
 var assembly = Assembly.GetExecutingAssembly();
 
 // Use minified version in production
-var cssFile = builder.Environment.IsDevelopment() 
-    ? "corporate.css" 
+var cssFile = builder.Environment.IsDevelopment()
+    ? "corporate.css"
     : "corporate.min.css";
 
 app.UseSwaggerUI(assembly, cssFile, options => { });
@@ -160,6 +162,7 @@ app.UseSwaggerUI(assembly, cssFile, options => { });
 **Creating minified files:**
 
 Use tools like:
+
 - [csso-cli](https://github.com/css/csso-cli): `csso corporate.css -o corporate.min.css`
 - [PostCSS + cssnano](https://cssnano.co/): `postcss corporate.css -o corporate.min.css --use cssnano`
 - Online tools: [CSS Minifier](https://cssminifier.com/)

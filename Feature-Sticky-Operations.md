@@ -40,18 +40,19 @@ app.UseSwaggerUi(Theme.Dark, settings =>
 
 ## Customization
 
-Adjust the sticky offset with CSS:
+Adjust the sticky operations appearance when hovering:
 
 ```css
 :root {
-    --sticky-operations-top-offset: 80px; /* Adjust based on your topbar height */
+  --opblock-tag-pinned-background-color-hover: #your-color; /* Background color when hovering over pinned tag */
 }
 ```
 
 ## Compatibility
 
 **Works with:**
-- ✅ All predefined themes
+
+- ✅ All [predefined themes](Predefined-Themes)
 - ✅ [Custom themes](Custom-Themes)
 - ✅ All other [advanced features](Advanced-Options)
 - ✅ [Theme Switcher](Feature-Dynamic-Theme-Switcher)

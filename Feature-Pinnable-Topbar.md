@@ -6,7 +6,6 @@ Add a pin button to keep the top navigation bar fixed at the top of the page.
 
 - ✅ **Quick Access** - API definitions dropdown always accessible
 - ✅ **User Control** - Users can pin/unpin as needed
-- ✅ **Persistent State** - Pin state saved in local storage
 - ✅ **Smooth Animation** - Elegant pin/unpin transitions
 
 ## Visual Example
@@ -45,16 +44,17 @@ Style the pinned topbar:
 
 ```css
 :root {
-    --topbar-pinned-background-color: #your-color;
-    --topbar-pinned-shadow-color: rgba(0, 0, 0, 0.3);
-    --topbar-pin-icon-color: #your-icon-color;
+  --topbar-pinned-background-color: #your-color;
+  --topbar-pinned-shadow-color: rgba(0, 0, 0, 0.3);
+  --topbar-pin-icon-color: #your-icon-color;
 }
 ```
 
 ## Compatibility
 
 **Works with:**
-- ✅ All predefined themes
+
+- ✅ All [predefined themes](Predefined-Themes)
 - ✅ [Custom themes](Custom-Themes)
 - ✅ All other [advanced features](Advanced-Options)
 - ✅ [Theme Switcher](Feature-Dynamic-Theme-Switcher)

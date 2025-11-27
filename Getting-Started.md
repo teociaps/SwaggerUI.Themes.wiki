@@ -1,4 +1,4 @@
-Welcome to **SwaggerUI.Themes**! This guide will help you integrate beautiful themes into your Swagger UI documentation in minutes.
+Welcome to **SwaggerUI.Themes**! This guide will help you integrate beautiful themes into your Swagger UI documentation in seconds.
 
 ## Installation
 

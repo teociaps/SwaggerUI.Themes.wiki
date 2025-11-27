@@ -57,8 +57,8 @@ The theme switcher operates in three phases:
 Automatically scans your assembly for available themes:
 
 - All predefined themes (`Theme.Dark`, `Theme.Light`, etc.)
-- Custom themes from `SwaggerThemes` folder (including [nested folders](Method-Embedded-Files#nested-folder-organization))
-- Theme classes inheriting from `BaseTheme`
+- Custom themes from `SwaggerThemes` folder (including [nested folders](Custom-Themes#nested-folder-structure))
+- Theme classes inheriting from `BaseTheme` wherever they are defined
 
 ### 2. Registration Phase
 
@@ -67,7 +67,7 @@ Creates HTTP endpoints for each discovered theme:
 - `/styles/dark.css`
 - `/styles/light.css`
 - `/styles/your-custom-theme.css`
-- `/metadata.json` - List of all available themes
+- `/themes/metadata.json` - List of all available themes
 
 ### 3. Runtime Switching
 
@@ -207,48 +207,6 @@ app.UseSwaggerUI(Theme.Dark, options =>
 });
 ```
 
-## Examples
-
-### Example 1: Simple Theme Switcher
-
-```csharp
-// Show all predefined themes
-app.UseSwaggerUI(Theme.Dark, options =>
-{
-    options.SwaggerEndpoint("/swagger/v1/swagger.json", "My API");
-    options.EnableThemeSwitcher();
-});
-```
-
-### Example 2: Company Themes Only
-
-```csharp
-// Show only your branded themes
-public class BrandThemes : Theme
-{
-    protected BrandThemes(string fileName) : base(fileName) { }
-    public static BrandThemes Corporate => new("corporate.css");
-    public static BrandThemes Marketing => new("marketing.css");
-}
-
-app.UseSwaggerUI(BrandThemes.Corporate, options =>
-{
-    options.EnableThemeSwitcher(ThemeSwitcherOptions.CustomOnly());
-});
-```
-
-### Example 3: Curated Theme Selection
-
-```csharp
-// Specific themes with custom display format
-app.UseSwaggerUI(Theme.Dark, options =>
-{
-    options.EnableThemeSwitcher(new ThemeSwitcherOptions()
-        .WithThemes(Theme.Dark, Theme.Light, CompanyThemes.Corporate)
-        .WithDisplayFormat("🎨 {name}"));
-});
-```
-
 ## Browser Compatibility
 
 The theme switcher requires:
@@ -265,7 +223,7 @@ The theme switcher requires:
 
 - ✅ **Lazy loading** - Themes are loaded only when selected
 - ✅ **Cached** - Browser caches theme CSS files
-- ✅ **Minified** - Uses minified CSS by default (only for predefined themes)
+- ✅ **Minified** - Uses minified CSS (by default only for predefined themes)
 
 ### Optimization Tips
 
@@ -316,7 +274,7 @@ The theme switcher requires:
 **Ensure:**
 
 1. **Embedded resources** - CSS files are set as embedded resources
-2. **Naming convention** - Files are in `SwaggerThemes` or `SwaggerThemes.*` namespaces
+2. **Naming convention** - Files are in `SwaggerThemes` or `SwaggerThemes.*` namespaces or inherit from `BaseTheme`
 3. **Assembly reference** - Using the correct assembly in `UseSwaggerUI()`
 4. **Build action** - Files have "Embedded resource" build action
 5. **Not standalone** - Standalone themes lack JavaScript support required for the switcher
@@ -325,7 +283,7 @@ The theme switcher requires:
 
 **Works with:**
 
-- ✅ Predefined themes
+- ✅ [Predefined themes](Predefined-Themes)
 - ✅ [Custom themes](Custom-Themes) (Embedded Files, Theme Classes)
 - ✅ [Nested folder structures](Custom-Themes#nested-folder-structure)
 - ✅ All [advanced features](Advanced-Options)

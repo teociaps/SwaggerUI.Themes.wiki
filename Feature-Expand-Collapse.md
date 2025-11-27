@@ -41,7 +41,8 @@ app.UseSwaggerUi(Theme.Dark, settings =>
 ## Compatibility
 
 **Works with:**
-- ✅ All predefined themes
+
+- ✅ All [predefined themes](Predefined-Themes)
 - ✅ [Custom themes](Custom-Themes)
 - ✅ All other [advanced features](Advanced-Options)
 - ✅ [Theme Switcher](Feature-Dynamic-Theme-Switcher)

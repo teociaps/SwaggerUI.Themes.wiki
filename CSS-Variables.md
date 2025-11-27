@@ -406,7 +406,7 @@ Add variables to your custom CSS file using the `:root` selector:
 
 **Ensure you're not using a standalone theme:**
 
-Standalone themes and inline styles don't inherit CSS variables. Use a different method [regular custom theme](Custom-Themes#regular-vs-standalone-variants) instead.
+Standalone themes and inline styles don't inherit CSS variables. Use a [regular custom theme](Custom-Themes#regular-vs-standalone-variants) instead.
 
 ## Next Steps
 
