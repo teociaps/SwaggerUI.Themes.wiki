@@ -8,6 +8,8 @@
 
 <img width="800" src="https://raw.githubusercontent.com/teociaps/SwaggerUI.Themes/refs/heads/main/assets/swaggerui-themes-demo.gif" alt="SwaggerUI.Themes Demo">
 
+_Note: GIF framerate is limited. Actual transitions are buttery smooth!_
+
 Compatible with _Swashbuckle_ and _NSwag_, this library integrates effortlessly to transform usability and style—no hassle, just great results!
 
 > [!WARNING]
