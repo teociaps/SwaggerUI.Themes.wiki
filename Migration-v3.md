@@ -261,7 +261,7 @@ public class MyTheme : Theme
 }
 ```
 
-📖 **[Learn more about minification](Custom-Themes#quick-comparison)**
+📖 **[Learn more about minification →](Custom-Themes#quick-comparison)**
 
 ### 3. All Features on All Themes
 
