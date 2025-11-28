@@ -11,12 +11,12 @@
 Compatible with _Swashbuckle_ and _NSwag_, this library integrates effortlessly to transform usability and style—no hassle, just great results!
 
 > [!WARNING]
-> **Version 3.0.0 Breaking Changes**
+> **Version 3.x Breaking Changes**
 >
-> Upgrading from v2.0.0? Please review the **[Migration Guide](Migration-v3)** for important API changes.
+> Upgrading from v2.x? Please review the **[Migration Guide](Migration-v3)** for important API changes.
 
 > [!NOTE]
-> This documentation reflects **SwaggerUI.Themes v3.0.0**. For older versions, see the [Migration Guides](Migration-Guide).
+> This documentation reflects **SwaggerUI.Themes v3.x**. For older versions, see the [Migration Guides](Migration-Guide).
 
 ## Quick Start
 
