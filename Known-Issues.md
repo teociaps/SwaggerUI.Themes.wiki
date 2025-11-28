@@ -10,7 +10,7 @@ This page documents known issues and workarounds for SwaggerUI.Themes.
 
 **Workaround:** For now, use the feature with APIs that have a moderate number of endpoints.
 
-**Status:** Under investigation for future releases.
+**Status:** 🔧 Currently being fixed — a patch will be released in the next version to address rendering with very large APIs.
 
 ## Reporting Issues
 
