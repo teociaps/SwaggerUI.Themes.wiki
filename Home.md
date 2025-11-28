@@ -1,5 +1,5 @@
 <p>
-  <img align="left" width="50" height="50" src="https://raw.githubusercontent.com/teociaps/SwaggerUI.Themes/refs/heads/main/build/icon.png" alt="ico">
+  <img align="left" width="64" height="64" src="https://raw.githubusercontent.com/teociaps/SwaggerUI.Themes/refs/heads/main/build/icon.png" alt="ico">
 </p>
 
 # &nbsp;Swagger UI Themes for ASP.NET Core
