@@ -8,7 +8,7 @@ SwaggerUI.Themes provides three main categories of features to enhance your API 
 | ------------------------------------------ | -------------------------------------------- | ------------------------------------------- |
 | **🎨 [Theming](#theming)**                 | Beautiful visual designs and custom branding | Apply a predefined theme or create your own |
 | **⚡ [UI Enhancements](#ui-enhancements)** | Interactive features for better navigation   | Enable advanced options with one line       |
-| **🔧 [Customization](#customization)**     | Fine-tune colors, spacing, and typography    | Override CSS variables                      |
+| **🔧 [Customization](#customization)**     | Fine-tune colors and icons                   | Override CSS variables                      |
 
 ## Theming
 
