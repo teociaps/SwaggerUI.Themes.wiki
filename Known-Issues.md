@@ -1,5 +1,12 @@
 This page documents known issues and workarounds for SwaggerUI.Themes.
 
+**No known issues for now.**
+
+---
+
+<details>
+<summary>Fixed issues</summary>
+
 ## Expand/Collapse All Feature with Large APIs
 
 **Affects:** [Expand/Collapse All Feature](Feature-Expand-Collapse)
@@ -10,7 +17,9 @@ This page documents known issues and workarounds for SwaggerUI.Themes.
 
 **Workaround:** For now, use the feature with APIs that have a moderate number of endpoints.
 
-**Status:** 🔧 Currently being fixed — a patch will be released in the next version to address rendering with very large APIs.
+**Status:** ✅ Fixed in [v3.0.2](https://github.com/teociaps/SwaggerUI.Themes/releases/tag/v3.0.2)
+
+</details>
 
 ## Reporting Issues
 
