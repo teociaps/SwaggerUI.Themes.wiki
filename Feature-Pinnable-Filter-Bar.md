@@ -10,9 +10,7 @@ Add a pin button to keep the operation filter box fixed in place while scrolling
 
 ## Visual Example
 
-![pinnable filter bar gif]
-
-[Pinnable Filter Bar GIF]: https://raw.githubusercontent.com/teociaps/SwaggerUI.Themes/main/assets/pinnable-filter-bar.gif
+_Visual example coming soon._
 
 ## Quick Start
 
