@@ -38,6 +38,10 @@ app.UseSwaggerUi(Theme.Dark, settings =>
 });
 ```
 
+## Persistence
+
+The pinned/unpinned state is saved to the browser's `localStorage` (key `swaggerui-pinnable-topbar-preference`) and restored automatically on the next page load. If there's no saved preference yet, the topbar defaults to **pinned**.
+
 ## Customization
 
 Style the pinned topbar:

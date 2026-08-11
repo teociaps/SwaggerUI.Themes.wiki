@@ -6,6 +6,7 @@ The library provides several advanced features to enhance the Swagger UI experie
 | [**Dynamic Theme Switcher**](Feature-Dynamic-Theme-Switcher) 🔥 | Enables runtime theme switching with auto-discovery and remembers user selection.                                                        |
 | [**Sticky Operations**](Feature-Sticky-Operations)              | Keeps the operation summary (GET, POST, etc.) sticky at the top of the screen while scrolling through long parameter lists or responses. |
 | [**Pinnable Topbar**](Feature-Pinnable-Topbar)                  | Allows the top navigation bar to be pinned so it stays visible while scrolling.                                                          |
+| [**Pinnable Filter Bar**](Feature-Pinnable-Filter-Bar)          | Allows the operation filter box to be pinned so it stays visible while scrolling.                                                         |
 | [**Back To Top**](Feature-Back-To-Top)                          | Adds a button to quickly scroll back to the top of the page.                                                                             |
 | [**Expand/Collapse All**](Feature-Expand-Collapse)              | Adds buttons to expand or collapse all operations at once.                                                                               |
 

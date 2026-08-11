@@ -20,6 +20,7 @@
   - [Dynamic Theme Switcher](Feature-Dynamic-Theme-Switcher) 🔥
   - [Sticky Operations](Feature-Sticky-Operations)
   - [Pinnable Topbar](Feature-Pinnable-Topbar)
+  - [Pinnable Filter Bar](Feature-Pinnable-Filter-Bar)
   - [Back to Top Button](Feature-Back-To-Top)
   - [Expand/Collapse All](Feature-Expand-Collapse)
 - [CSS Variables Reference](CSS-Variables)

@@ -32,6 +32,7 @@ Add variables to your custom CSS file using the `:root` selector:
 | ------------- | --------------------- | ----------------------------------------------------------------------------------- |
 | `<color>`     | Any valid CSS color   | `#fff`, `red`, `rgba(136, 170, 212, 0.5)`, `hsla(0, 0%, 100%, 0.14)`, `transparent` |
 | `<image/svg>` | Image or SVG data URL | `url('data:image/svg+xml;charset=utf-8,<svg>...</svg>')`                            |
+| `<length>`    | Any valid CSS length  | `4.2rem`, `68px`, `3em`                                                             |
 
 ## Available CSS Variables
 
@@ -64,6 +65,7 @@ Add variables to your custom CSS file using the `:root` selector:
 --topbar-pinned-background-color: <color>; /* When pinned */
 --topbar-pinned-shadow-color: <color>; /* Pin shadow */
 --topbar-pin-icon-color: <color>; /* Pin button color */
+--topbar-pinned-height: <length>; /* Offset reserved for the pinned topbar */
 --topbar-border-color: <color>; /* Bottom border */
 --topbar-select-border-color: <color>;
 --topbar-select-label-color: <color>;
@@ -185,6 +187,8 @@ Add variables to your custom CSS file using the `:root` selector:
 --filter-operation-filter-input-border-color: <color>;
 --filter-download-failed-color: <color>;
 --filter-download-loading-color: <color>;
+--filterbar-pin-icon-color: <color>; /* Pin button color */
+--filterbar-pinned-height: <length>; /* Offset reserved for the pinned filter bar */
 --table-headers-example-color: <color>;
 --table-thead-border-bottom-color: <color>;
 ```

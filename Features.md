@@ -57,6 +57,7 @@ Unlock powerful interactive features that improve navigation and user experience
 | [**Dynamic Theme Switcher**](Feature-Dynamic-Theme-Switcher) 🔥 | Allow users to switch between themes at runtime with auto-discovery          | `EnableThemeSwitcher()`                 |
 | [**Sticky Operations**](Feature-Sticky-Operations)              | Keeps operation summary visible while scrolling through long parameter lists | `EnableStickyOperations()`              |
 | [**Pinnable Topbar**](Feature-Pinnable-Topbar)                  | Pin the navigation bar to stay visible while scrolling                       | `EnablePinnableTopbar()`                |
+| [**Pinnable Filter Bar**](Feature-Pinnable-Filter-Bar)          | Pin the operation filter box to stay visible while scrolling                 | `EnableFilter(pinned: true)`            |
 | [**Back to Top**](Feature-Back-To-Top)                          | Quick scroll-to-top button for easy navigation                               | `ShowBackToTopButton()`                 |
 | [**Expand/Collapse All**](Feature-Expand-Collapse)              | Bulk controls to expand or collapse all operations at once                   | `EnableExpandOrCollapseAllOperations()` |
 
