@@ -21,11 +21,11 @@ using AspNetCore.Swagger.Themes;
 
 app.UseSwaggerUI(Theme.Dark, options =>
 {
-    options.EnableFilter(pinned: true);
+    options.EnableFilter(pinnable: true);
 });
 ```
 
-> **Note**: Swashbuckle already supported `EnableFilter()` to show the filter box; this release adds the `bool pinned` overload to also make it pinnable.
+> **Note**: Swashbuckle already supported `EnableFilter()` to show the filter box; this release adds the `bool pinnable` overload to also make it pinnable.
 
 ### NSwag
 
@@ -34,11 +34,11 @@ using AspNetCore.Swagger.Themes;
 
 app.UseSwaggerUi(Theme.Dark, settings =>
 {
-    settings.EnableFilter(pinned: true);
+    settings.EnableFilter(pinnable: true);
 });
 ```
 
-> **Note**: `EnableFilter()` (with or without the `pinned` parameter) is brand new for NSwag - this library previously had no way to enable Swagger UI's native filter box for NSwag at all.
+> **Note**: `EnableFilter()` (with or without the `pinnable` parameter) is brand new for NSwag - this library previously had no way to enable Swagger UI's native filter box for NSwag at all.
 
 ## Persistence
 

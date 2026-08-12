@@ -41,7 +41,7 @@ app.UseSwaggerUI(Theme.Dark, options =>
     options.EnableExpandOrCollapseAllOperations();
 
     // Opt-in only - not included in EnableAllAdvancedOptions()
-    options.EnableFilter(pinned: true);
+    options.EnableFilter(pinnable: true);
 });
 ```
 
