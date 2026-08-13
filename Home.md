@@ -61,6 +61,10 @@ app.UseSwaggerUi(Theme.Dark);    // NSwag
 - [Features Overview](Features) - Complete capabilities reference
 - [Migration Guides](Migration-Guide) - Upgrade from older versions
 
+**Extensions:**
+
+- [API Counter](Feature-API-Counter) - Append operation counts to tag descriptions, via the separate `AspNetCore.SwaggerUI.Extensions` / `NSwag.AspNetCore.Extensions` packages
+
 ## Community & Support
 
 - 💬 **Questions?** Open an [issue on GitHub](https://github.com/teociaps/SwaggerUI.Themes/issues)

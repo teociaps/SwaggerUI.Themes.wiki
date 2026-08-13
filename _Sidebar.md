@@ -25,6 +25,10 @@
   - [Expand/Collapse All](Feature-Expand-Collapse)
 - [CSS Variables Reference](CSS-Variables)
 
+**🧩 Extensions**
+
+- [API Counter](Feature-API-Counter)
+
 **📖 Migration Guides**
 
 - [Overview](Migration-Guide)

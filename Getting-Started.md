@@ -137,6 +137,31 @@ Explore built-in themes ready to use. [View all themes →](Predefined-Themes)
 
 Explore the [NSwag sample project](https://github.com/teociaps/SwaggerUI.Themes/tree/main/samples/Sample.AspNetCore.SwaggerUI.NSwag) for a complete working example.
 
+## Extensions (Optional)
+
+Beyond theming, a separate **Extensions** package family adds functional capabilities to your OpenAPI document - independent of (and combinable with) the theming packages above:
+
+| Implementation                      | Package Name                      | NuGet Command                                        |
+| ------------------------------------ | ---------------------------------- | ----------------------------------------------------- |
+| **Swashbuckle**                      | `AspNetCore.SwaggerUI.Extensions`  | `dotnet add package AspNetCore.SwaggerUI.Extensions`  |
+| **NSwag**                             | `NSwag.AspNetCore.Extensions`      | `dotnet add package NSwag.AspNetCore.Extensions`      |
+
+```csharp
+// Swashbuckle
+builder.Services.AddSwaggerGen(c =>
+{
+    c.AppendOperationCountToTags();
+});
+
+// NSwag
+builder.Services.AddOpenApiDocument(c =>
+{
+    c.AppendOperationCountToTags();
+});
+```
+
+See [API Counter](Feature-API-Counter) for customization options.
+
 ## Troubleshooting
 
 ### • Changes Not Appearing

@@ -2,13 +2,14 @@ Discover everything SwaggerUI.Themes can do to transform your Swagger UI documen
 
 ## Overview
 
-SwaggerUI.Themes provides three main categories of features to enhance your API documentation:
+SwaggerUI.Themes provides three main categories of features to enhance your API documentation, plus a separate Extensions package family for functional (non-visual) capabilities:
 
 | Category                                   | What It Enables                              | Quick Start                                 |
 | ------------------------------------------ | -------------------------------------------- | ------------------------------------------- |
 | **🎨 [Theming](#theming)**                 | Beautiful visual designs and custom branding | Apply a predefined theme or create your own |
 | **⚡ [UI Enhancements](#ui-enhancements)** | Interactive features for better navigation   | Enable advanced options with one line       |
 | **🔧 [Customization](#customization)**     | Fine-tune colors and icons                   | Override CSS variables                      |
+| **🧩 [Extensions](#extensions)**           | Functional enhancements beyond theming       | Install a separate Extensions package       |
 
 ## Theming
 
@@ -114,6 +115,24 @@ Override specific CSS variables to customize any theme:
 ```
 
 📖 **[View complete CSS Variables Reference →](CSS-Variables)**
+
+## Extensions
+
+Beyond theming, the separate **Extensions** packages (`AspNetCore.SwaggerUI.Extensions` for Swashbuckle, `NSwag.AspNetCore.Extensions` for NSwag) add functional capabilities to your OpenAPI document generation - independent of the theming library.
+
+| Feature                                | Description                                                 | Enable Method                  |
+| --------------------------------------- | ------------------------------------------------------------ | -------------------------------- |
+| [**API Counter**](Feature-API-Counter) | Automatically appends operation counts to tag descriptions   | `AppendOperationCountToTags()` |
+
+**Quick Example:**
+
+```csharp
+builder.Services.AddSwaggerGen(c => c.AppendOperationCountToTags());     // Swashbuckle
+// or
+builder.Services.AddOpenApiDocument(c => c.AppendOperationCountToTags()); // NSwag
+```
+
+📖 **[Learn more about API Counter →](Feature-API-Counter)**
 
 ## Combining Features
 
