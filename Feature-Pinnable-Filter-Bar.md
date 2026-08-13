@@ -51,8 +51,8 @@ Style the pinned filter bar:
 ```css
 :root {
   --filterbar-pin-icon-color: #your-icon-color;
-  --topbar-pinned-height: 4.2rem;
-  --filterbar-pinned-height: 7.2rem;
+  --topbar-pinned-height: 4rem;
+  --filterbar-pinned-height: 5rem;
 }
 ```
 
