@@ -207,6 +207,10 @@ app.UseSwaggerUI(Theme.Dark, options =>
 });
 ```
 
+### • Swashbuckle's Native Dark Mode Toggle Missing
+
+**This is intentional, not a bug.** Swashbuckle.AspNetCore 10.x added its own built-in dark-mode toggle to the topbar. It layers swagger-ui's own dark CSS on top of whatever theme is active, which visibly clashes with it - so this library hides it automatically. Use [Theme.Dark](Predefined-Themes) or [Theme Switcher](Feature-Dynamic-Theme-Switcher) instead; both are designed to work with this library's theming and don't have that conflict.
+
 **Check browser console** (F12) for JavaScript errors.
 
 ### • Still Having Issues?
